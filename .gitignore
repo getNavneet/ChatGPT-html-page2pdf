@@ -1,0 +1,47 @@
+# Ignore all HTML files
+*.html
+
+# Ignore other generated output
+*.log
+*.tmp
+
+#ignore output folders
+output/
+logs/
+
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore node modules
+node_modules/
+
+# Ignore environment files
+.env
+
+# Ignore build directories
+dist/
+build/
+out/
+.cache/
+.vscode/
+.idea/
+.sass-cache/
+.pytest_cache/
+
+
+# Ignore compiled files
+*.pyc
+*.class
+*.o
+
+
+# Ignore package files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+
+
